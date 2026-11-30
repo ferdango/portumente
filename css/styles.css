@@ -535,17 +535,6 @@ section[id], article[id] { scroll-margin-top: 96px; }
   color: var(--ink);
 }
 .band { padding-block: calc(var(--wave-h) + clamp(56px, 7vw, 96px)); }
-.bars-deco {
-  position: absolute; right: clamp(-40px, -2vw, 0px); top: 50%; z-index: -1;
-  display: flex; align-items: center; gap: 14px;
-  height: 220px; translate: 0 -50%; opacity: .32;
-}
-.bars-deco span { width: 32px; border-radius: 99px; animation: eq 3.2s ease-in-out infinite alternate; }
-.bars-deco span:nth-child(1) { height: 100%; background: var(--azul); }
-.bars-deco span:nth-child(2) { height: 80%;  background: var(--naranja); animation-delay: -.6s; }
-.bars-deco span:nth-child(3) { height: 68%;  background: var(--rosa); animation-delay: -1.2s; }
-.bars-deco span:nth-child(4) { height: 56%;  background: var(--amarillo); animation-delay: -1.8s; }
-.bars-deco span:nth-child(5) { height: 46%;  background: var(--azul-suave); animation-delay: -2.4s; }
 .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(20px, 3vw, 40px); }
 /* Cada dato con su cápsula de color, como el «ritmo» del manual */
 .stat::before { content: ""; display: block; width: 46px; height: 12px; margin-bottom: 16px; border-radius: 99px; background: var(--sc); transform: rotate(-6deg); }
@@ -1119,7 +1108,6 @@ html.framed body { display: none !important; }
   15%, 80% { opacity: 1; transform: none; }
   100% { opacity: 0; transform: scale(.8); height: 0; padding-block: 0; margin-top: -10px; }
 }
-@keyframes eq { from { transform: scaleY(.75); } to { transform: scaleY(1.05); } }
 @keyframes sprout { from { transform: scale(0) translateY(20px); } to { transform: none; } }
 @keyframes sway { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
 @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
@@ -1159,7 +1147,6 @@ html.framed body { display: none !important; }
   .school-visual { max-width: 380px; }
   .faq-grid .section-head { position: static; }
   .stats-grid { grid-template-columns: repeat(2, 1fr); row-gap: 36px; }
-  .bars-deco { display: none; }
   .rec-story { grid-template-columns: 1fr; }
   .rec-sticky { display: none; }
   .rec-steps { gap: 18px; padding: 0; }
