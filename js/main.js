@@ -187,7 +187,7 @@
       labelEl.textContent = days === 1 ? 'día para empezar' : 'días para empezar';
     } else if (now <= end) {
       daysEl.textContent = '¡Ya!';
-      labelEl.textContent = 'el taller está en curso';
+      labelEl.textContent = 'el programa está en curso';
       subEl.textContent = 'Escríbenos para consultar cupos';
     } else {
       daysEl.textContent = '✓';

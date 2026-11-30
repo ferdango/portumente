@@ -1,10 +1,10 @@
 # Por tu mente · Verano REC
 
-Landing page del **taller de verano Verano REC** (Regular · Enseñar · Conectar) de **Por tu mente**, construida con el manual de identidad de la marca.
+Landing page del **programa de verano Verano REC** (Regular · Enseñar · Conectar) de **Por tu mente**, construida con el manual de identidad de la marca.
 
 🔗 **Sitio publicado:** https://ferdango.github.io/portumente/
 
-## Contenido del taller
+## Contenido del programa
 
 - **Fechas:** del 11 de enero al 26 de febrero de 2027
 - **Edades:** 4 a 18 años · estimulación temprana por las mañanas (desde los 8 meses)
