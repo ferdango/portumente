@@ -8,7 +8,7 @@ Landing page del **taller de verano Verano REC** (Regula · Enseña · Conecta) 
 
 - **Fechas:** del 11 de enero al 26 de febrero de 2027
 - **Edades:** 4 a 18 años · estimulación temprana por las mañanas (desde los 8 meses)
-- **Áreas:** Regula (terapia sensorial) · Enseña (atención y concentración) · Conecta (terapia de conducta)
+- **Áreas (Método R.E.C.):** Regula (terapia sensorial, verde) · Enseña (terapia de atención, celeste) · Conecta (terapia de conducta, rosa)
 - **También:** reforzamiento escolar con el enfoque «Primero regulo, luego enseño» (edades, cursos y horarios por WhatsApp)
 - **Contacto:** WhatsApp 940 399 776 · Instagram @portu_mente · Av. Mariscal Castilla 263, Huacho (frente al colegio Cristo Rey)
 
@@ -21,8 +21,10 @@ js/init.js                 Inicialización temprana + protección anti-clickjack
 js/main.js                 Interacciones (scroll, formulario → WhatsApp, mapa, menú)
 js/vendor/lenis.min.js     Desplazamiento suave (Lenis 1.1.20, MIT) alojado localmente
 fonts/                     Inter variable (SIL OFL 1.1) alojada localmente
-assets/                    Logotipo e isotipo en SVG, imagen para redes (og)
+assets/                    Logotipo e isotipo en SVG, imagen para redes (og) y logo de Wuality
 ```
+
+Los cinco personajes de la marca (tulipán, flor, estrella, trébol y masita) están como símbolos SVG dentro de `index.html`, redibujados en vector a partir de las piezas de Por tu mente para que se vean nítidos y puedan animarse.
 
 Sin dependencias de compilación: es HTML, CSS y JavaScript estático.
 
