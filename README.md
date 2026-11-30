@@ -1,6 +1,6 @@
 # Por tu mente · Verano REC
 
-Landing page del **taller de verano Verano REC** (Regula · Enseña · Conecta) de **Por tu mente**, construida con el manual de identidad de la marca.
+Landing page del **taller de verano Verano REC** (Regular · Enseñar · Conectar) de **Por tu mente**, construida con el manual de identidad de la marca.
 
 🔗 **Sitio publicado:** https://ferdango.github.io/portumente/
 
@@ -8,7 +8,7 @@ Landing page del **taller de verano Verano REC** (Regula · Enseña · Conecta) 
 
 - **Fechas:** del 11 de enero al 26 de febrero de 2027
 - **Edades:** 4 a 18 años · estimulación temprana por las mañanas (desde los 8 meses)
-- **Áreas (Método R.E.C.):** Regula (terapia sensorial, verde) · Enseña (terapia de atención, celeste) · Conecta (terapia de conducta, rosa)
+- **Áreas (Método R.E.C.):** Regular (terapia sensorial, verde) · Enseñar (terapia de atención, celeste) · Conectar (terapia de conducta, rosa)
 - **También:** reforzamiento escolar con el enfoque «Primero regulo, luego enseño» (edades, cursos y horarios por WhatsApp)
 - **Contacto:** WhatsApp 940 399 776 · Instagram @portu_mente · Av. Mariscal Castilla 263, Huacho (frente al colegio Cristo Rey)
 

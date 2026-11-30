@@ -24,8 +24,8 @@
   --naranja: #EBA06C;
 
   /* Método R.E.C. y personajes (reels de noviembre 2026) */
-  --verde: #A3CAAB;          /* R · Regula */
-  --celeste: #00A6FA;        /* E · Enseña */
+  --verde: #A3CAAB;          /* R · Regular */
+  --celeste: #00A6FA;        /* E · Enseñar */
   --lavanda: #E2DEF9;
   --ola-rosa: #F7B1F7;
   --ola-azul: #7C97F0;
@@ -61,7 +61,7 @@
   --ease-out: cubic-bezier(.22, 1, .36, 1);
   --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
 
-  --header-h: 145px;
+  --header-h: 124px;
   --gutter: clamp(16px, 4vw, 40px);
   color-scheme: light;
 }
@@ -236,12 +236,12 @@ section[id], article[id] { scroll-margin-top: 96px; }
 }
 .brand {
   position: relative; display: block; flex: none;
-  width: 260px; height: 109px;  /* tamaño mínimo digital del logotipo: 260 px */
+  width: 210px; height: 88px;  /* el manual pide 260 px como mínimo digital; Fernando lo pidió más pequeño */
   color: var(--morado);
   transition: width .6s var(--ease-out), height .6s var(--ease-out);
 }
 .brand svg { position: absolute; left: 0; top: 0; transition: opacity .4s, transform .6s var(--ease-out); }
-.brand-full { width: 260px; height: 109px; transform-origin: left center; }
+.brand-full { width: 210px; height: 88px; transform-origin: left center; }
 .brand-mark { width: 44px; height: 45px; opacity: 0; transform: scale(.6) rotate(-30deg); }
 
 .main-nav { display: flex; gap: 4px; margin-left: auto; }
@@ -1132,7 +1132,8 @@ html.framed body { display: none !important; }
 }
 
 @media (max-width: 720px) {
-  :root { --header-h: 135px; }
+  :root { --header-h: 104px; }
+  .brand, .brand-full { width: 176px; height: 74px; }
   .header-cta { display: none; }
   .header-cta + .menu-toggle { margin-left: auto; }
   .header-inner { padding-block: 13px; }
