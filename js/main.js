@@ -23,7 +23,7 @@
     if (!isNaN(v)) el.style.setProperty('--d', v + 's');
   });
   $$('.sun .ray').forEach(function (ray, i) { ray.style.setProperty('--i', i); });
-  var chatDelays = [0, 0.55, 1.1, 1.7, 2.95, 3.6];
+  var chatDelays = [0, 0.55, 1.1, 1.7, 2.95, 3.6, 4.4, 5];
   $$('.chat-body > *').forEach(function (el, i) { el.style.setProperty('--cd', (chatDelays[i] || i * 0.6) + 's'); });
 
   var yearEl = $('[data-year]');
@@ -97,6 +97,80 @@
     revealEls.forEach(function (el) { revealIO.observe(el); });
   } else {
     revealEls.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  /* ---------- Chat interactivo: el papá o la mamá elige qué le preocupa ----------
+     Respuestas fijas con el contenido de los reels del Método R.E.C. (no se envía nada). */
+  var AREAS = {
+    r: { name: 'Regular', therapy: 'Terapia sensorial', ch: 'clover', card: 'regular',
+         text: 'Cuando el cuerpo está en alerta, aprender cuesta el doble. Por eso empezamos por el cuerpo: circuito de calma y caja de la calma.' },
+    e: { name: 'Enseñar', therapy: 'Terapia de atención', ch: 'star', card: 'ensenar',
+         text: 'Sostener la atención es una habilidad que se entrena, y la entrenamos jugando: juegos de memoria, planificación y control de impulsos.' },
+    c: { name: 'Conectar', therapy: 'Terapia de conducta', ch: 'blob', card: 'conectar',
+         text: 'Esperar, compartir, ganar y perder también se aprenden: juego en grupo, percusión corporal y entrenamiento a padres.' }
+  };
+  var chatBody = $('.chat-body');
+  var quick = $('.chat .quick');
+  function el(tag, cls, text) {
+    var n = doc.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  }
+  function scrollChat() {
+    if (chatBody) chatBody.scrollTo({ top: chatBody.scrollHeight, behavior: reduceMotion ? 'auto' : 'smooth' });
+  }
+  if (chatBody && quick) {
+    var busy = false;
+    $$('button', quick).forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        if (busy) return;
+        var key = btn.getAttribute('data-area');
+        var area = AREAS[key];
+        if (!area) return;
+        busy = true;
+        btn.classList.add('is-used');
+        var asked = btn.textContent;
+        chatBody.insertBefore(el('p', 'msg msg-out msg-live', asked), quick);
+        var typing = el('p', 'typing typing-live');
+        typing.appendChild(el('span'));
+        typing.appendChild(el('span'));
+        typing.appendChild(el('span'));
+        chatBody.insertBefore(typing, quick);
+        scrollChat();
+        setTimeout(function () {
+          chatBody.removeChild(typing);
+          var reply = el('div', 'msg msg-in msg-live msg-rec rec-' + key);
+          var svg = doc.createElementNS('http://www.w3.org/2000/svg', 'svg');
+          svg.setAttribute('class', 'msg-ch');
+          svg.setAttribute('viewBox', '0 0 200 220');
+          svg.setAttribute('aria-hidden', 'true');
+          var use = doc.createElementNS('http://www.w3.org/2000/svg', 'use');
+          use.setAttribute('href', '#ch-' + area.ch);
+          svg.appendChild(use);
+          reply.appendChild(svg);
+          var title = el('p', 'msg-title');
+          title.appendChild(el('b', '', area.name));
+          title.appendChild(doc.createTextNode(' · ' + area.therapy));
+          reply.appendChild(title);
+          reply.appendChild(el('p', '', area.text));
+          var actions = el('p', 'msg-actions');
+          var see = el('a', 'msg-link', 'Ver ' + area.name);
+          see.href = '#' + area.card;
+          var wa = el('a', 'msg-wa', 'Consultar por WhatsApp');
+          wa.href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(
+            'Hola, mi hijo(a): ' + asked.toLowerCase() + '. Quisiera información sobre Verano REC y el área ' + area.name + '.');
+          wa.target = '_blank';
+          wa.rel = 'noopener noreferrer';
+          actions.appendChild(see);
+          actions.appendChild(wa);
+          reply.appendChild(actions);
+          chatBody.insertBefore(reply, quick);
+          scrollChat();
+          busy = false;
+        }, reduceMotion ? 0 : 1100);
+      });
+    });
   }
 
   /* ---------- Cuenta regresiva ---------- */
