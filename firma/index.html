@@ -4,12 +4,66 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Firma de correo · Por tu mente</title>
+<title>Firmas · Por tu mente</title>
+<style>
+  @font-face{font-family:Inter;src:url(../fonts/inter-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap}
+  *{box-sizing:border-box}
+  body{margin:0;background:#F7F6FD;color:#271C63;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.5}
+  .wrap{max-width:760px;margin:0 auto;padding:28px 18px 56px}
+  header{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+  header img{height:44px;width:auto}
+  h1{font-size:26px;line-height:1.15;margin:18px 0 4px;font-weight:800;letter-spacing:-.3px}
+  .lead{margin:0 0 22px;color:#5B57A6;font-size:15px}
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+  nav a{font-size:14px;font-weight:600;color:#271C63;text-decoration:none;background:#fff;border:1.5px solid #E2DEF9;border-radius:99px;padding:7px 14px}
+  nav a:hover{border-color:#8099F3}
+  section{background:#fff;border-radius:20px;padding:22px 20px;margin-bottom:18px;box-shadow:0 1px 0 #ECEAF8}
+  h2{font-size:19px;margin:0 0 4px;font-weight:800;display:flex;align-items:center;gap:9px}
+  h2 .dot{width:12px;height:12px;border-radius:50%;flex:none}
+  .hint{margin:0 0 16px;font-size:14px;color:#5B57A6}
+  .btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .btn{font:inherit;font-size:14px;font-weight:700;border:0;border-radius:12px;padding:10px 16px;cursor:pointer;background:#F4D575;color:#271C63;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+  .btn.alt{background:#EEECFA}
+  .btn:focus-visible{outline:3px solid #8099F3;outline-offset:2px}
+  .ok{font-size:13px;font-weight:600;color:#2E8B57;align-self:center;opacity:0;transition:opacity .2s}
+  .ok.show{opacity:1}
+  .sigbox{border:1.5px dashed #E2DEF9;border-radius:14px;padding:14px;overflow-x:auto;background:#fff}
+  .chat{background:#E7DDD3;border-radius:14px;padding:16px;background-image:radial-gradient(#d9cfc4 1px,transparent 1px);background-size:14px 14px}
+  .chat.fb{background:#F0F2F5;background-image:none}
+  .bubble{background:#fff;border-radius:10px 10px 10px 2px;padding:10px 12px;max-width:430px;white-space:pre-wrap;font-size:14.5px;line-height:1.45;color:#111;box-shadow:0 1px 1px rgba(0,0,0,.08);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+  .chat.wa .bubble{background:#D9FDD3;border-radius:10px 10px 2px 10px;margin-left:auto}
+  .chat.fb .bubble{background:#0084FF;color:#fff;border-radius:18px 18px 4px 18px;margin-left:auto}
+  .bubble + .bubble{margin-top:10px}
+  .label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#8099F3;margin:16px 0 6px}
+  .label:first-child{margin-top:0}
+  .card{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:20px;align-items:start}
+  .card video{width:100%;height:auto;border-radius:16px;display:block;background:#fff;box-shadow:0 0 0 1.5px #E2DEF9}
+  .card ul{margin:0;padding-left:18px;font-size:14px;color:#3d3780}
+  .card li{margin-bottom:6px}
+  ol{margin:10px 0 0;padding-left:20px;font-size:14px;color:#3d3780}
+  ol li{margin-bottom:4px}
+  footer{text-align:center;font-size:12px;color:#8C88C4;margin-top:26px}
+  @media (max-width:600px){.card{grid-template-columns:1fr}}
+</style>
 </head>
-<body style="margin:24px;font-family:Arial,Helvetica,sans-serif;">
-<p style="font-size:13px;color:#555;margin:0 0 16px;">Selecciona la firma de abajo (o Ctrl/Cmd + A), cópiala y pégala en Gmail → Configuración → Firma.</p>
-<!-- Para Gmail: abre este archivo en el navegador, selecciona todo (Ctrl/Cmd + A), copia y pega en Configuración → Firma. -->
-<!-- La imagen debe estar publicada en internet: reemplaza la URL de abajo si la subes a otro lugar. -->
+<body>
+<div class="wrap">
+  <header><img src="../assets/logo-por-tu-mente.svg" alt="Por tu mente"></header>
+  <h1>Firmas de Por tu mente</h1>
+  <p class="lead">Todo listo para copiar: correo, WhatsApp, Facebook y una tarjeta animada para enviar.</p>
+  <nav>
+    <a href="#correo">Correo</a>
+    <a href="#whatsapp">WhatsApp</a>
+    <a href="#facebook">Facebook / Messenger</a>
+    <a href="#tarjeta">Tarjeta animada</a>
+  </nav>
+
+  <!-- 1. CORREO -->
+  <section id="correo">
+    <h2><span class="dot" style="background:#8099F3"></span>Firma de correo (Gmail)</h2>
+    <p class="hint">Toca «Copiar firma de correo» y pégala en Gmail → Configuración → Ver todos los ajustes → Firma.</p>
+    <div class="sigbox">
+      <div id="firma-correo">
 <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
   <tr>
     <td style="padding:0;">
@@ -32,5 +86,121 @@
     </td>
   </tr>
 </table>
+      </div>
+    </div>
+    <div class="btns">
+      <button class="btn" data-copy-html="firma-correo">Copiar firma de correo</button>
+      <span class="ok" aria-live="polite"></span>
+    </div>
+  </section>
+
+  <!-- 2. WHATSAPP -->
+  <section id="whatsapp">
+    <h2><span class="dot" style="background:#25D366"></span>Firma para WhatsApp</h2>
+    <p class="hint">Los asteriscos ponen el texto en <b>negrita</b> y los guiones bajos en <i>cursiva</i> al enviarlo.</p>
+    <div class="chat wa">
+      <div class="label">Completa</div>
+      <div class="bubble" id="wa-larga">🌸 *Por tu mente* · Centro psicológico
+_Un espacio para conversar, conectar y cuidar lo que sentimos._
+
+📲 +51 940 399 776
+📍 Av. Mariscal Castilla 263, Huacho (frente al colegio Cristo Rey)
+📸 IG y TikTok: @portu_mente
+👍 Facebook: @portumente</div>
+      <div class="label">Corta</div>
+      <div class="bubble" id="wa-corta">🌸 *Por tu mente* · Centro psicológico
+📲 940 399 776 · 📍 Huacho</div>
+    </div>
+    <div class="btns">
+      <button class="btn" data-copy-text="wa-larga">Copiar completa</button>
+      <button class="btn alt" data-copy-text="wa-corta">Copiar corta</button>
+      <span class="ok" aria-live="polite"></span>
+    </div>
+    <ol>
+      <li><b>WhatsApp Business:</b> Herramientas para la empresa → Respuestas rápidas → añade una con el atajo <b>/firma</b> y pega el texto. Luego solo escribe /firma en cualquier chat.</li>
+      <li>Para que se vea con más estilo, envía antes o después la <a href="#tarjeta">tarjeta animada</a>.</li>
+    </ol>
+  </section>
+
+  <!-- 3. FACEBOOK -->
+  <section id="facebook">
+    <h2><span class="dot" style="background:#0084FF"></span>Firma para Facebook y Messenger</h2>
+    <p class="hint">Sin asteriscos (Facebook no los convierte en negrita) y con el enlace directo a WhatsApp, que en Facebook se puede tocar.</p>
+    <div class="chat fb">
+      <div class="bubble" id="fb-firma">🌸 Por tu mente · Centro psicológico
+Un espacio para conversar, conectar y cuidar lo que sentimos.
+
+💬 WhatsApp: +51 940 399 776 → wa.me/51940399776
+📍 Av. Mariscal Castilla 263, Huacho (frente al colegio Cristo Rey)
+📸 Instagram y TikTok: @portu_mente</div>
+    </div>
+    <div class="btns">
+      <button class="btn" data-copy-text="fb-firma">Copiar firma de Facebook</button>
+      <span class="ok" aria-live="polite"></span>
+    </div>
+    <ol>
+      <li><b>Messenger / Meta Business Suite:</b> Bandeja de entrada → Respuestas guardadas → crea una llamada «Firma» y pega el texto.</li>
+      <li>En comentarios y publicaciones, pégala al final del texto.</li>
+    </ol>
+  </section>
+
+  <!-- 4. TARJETA -->
+  <section id="tarjeta">
+    <h2><span class="dot" style="background:#F4D575"></span>Tarjeta animada para enviar</h2>
+    <p class="hint">Una tarjeta cuadrada con los personajes animados para mandar por chat o subir a historias.</p>
+    <div class="card">
+      <video src="tarjeta-por-tu-mente.mp4" poster="tarjeta-por-tu-mente.png" autoplay loop muted playsinline aria-label="Tarjeta animada de Por tu mente"></video>
+      <div>
+        <ul>
+          <li><b>WhatsApp:</b> descarga el MP4 y envíalo. Como dura 4 segundos, WhatsApp te deja enviarlo como GIF (se repite solo).</li>
+          <li><b>Messenger:</b> descarga el GIF y envíalo como foto: se ve animado.</li>
+          <li><b>Imagen fija:</b> el PNG sirve para el catálogo o como foto de un estado.</li>
+        </ul>
+        <div class="btns">
+          <a class="btn" href="tarjeta-por-tu-mente.mp4" download>Descargar MP4</a>
+          <a class="btn alt" href="tarjeta-por-tu-mente.gif" download>Descargar GIF</a>
+          <a class="btn alt" href="tarjeta-por-tu-mente.png" download>Descargar PNG</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>Por tu mente · Av. Mariscal Castilla 263, Huacho · Diseñado por Wuality</footer>
+</div>
+<script>
+(function(){
+  function flash(btn,msg){
+    var ok=btn.parentNode.querySelector('.ok');
+    if(!ok) return;
+    ok.textContent=msg; ok.classList.add('show');
+    clearTimeout(ok._t); ok._t=setTimeout(function(){ok.classList.remove('show');},2200);
+  }
+  function selectAndCopy(el){
+    var r=document.createRange(); r.selectNodeContents(el);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    var done=false; try{done=document.execCommand('copy');}catch(e){}
+    s.removeAllRanges(); return done;
+  }
+  document.querySelectorAll('[data-copy-text]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var el=document.getElementById(btn.getAttribute('data-copy-text'));
+      var txt=el.textContent;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(txt).then(function(){flash(btn,'¡Copiada!');},function(){flash(btn,selectAndCopy(el)?'¡Copiada!':'Selecciónala y cópiala a mano');});
+      } else { flash(btn,selectAndCopy(el)?'¡Copiada!':'Selecciónala y cópiala a mano'); }
+    });
+  });
+  document.querySelectorAll('[data-copy-html]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var el=document.getElementById(btn.getAttribute('data-copy-html'));
+      var html=el.innerHTML, plain=el.innerText;
+      if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){
+        var item=new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([plain],{type:'text/plain'})});
+        navigator.clipboard.write([item]).then(function(){flash(btn,'¡Copiada! Pégala en Gmail');},function(){flash(btn,selectAndCopy(el)?'¡Copiada!':'Selecciónala y cópiala a mano');});
+      } else { flash(btn,selectAndCopy(el)?'¡Copiada!':'Selecciónala y cópiala a mano'); }
+    });
+  });
+})();
+</script>
 </body>
 </html>
